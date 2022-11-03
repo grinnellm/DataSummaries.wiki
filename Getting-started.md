@@ -59,8 +59,8 @@ Alternatively, clone the repos and then `build` them on your machine.
 
 I am able to run the data summaries using RStudio version 2022.07.1+554.
 You can tell RStudio to use 32-bit R in `Tools > Global options > General > R version > Choose a specific version > Browse`.
-Some other versions or RStudio seem to have issues connecting with the databases;
-if this isn't working for you, you may have to run the data summaries in the R Gui.
+Some versions of RStudio have issues connecting with the databases;
+if you are having issues, run the data summaries in the R Gui.
 
 ## Run the data summaries
 
