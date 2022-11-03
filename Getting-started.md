@@ -72,12 +72,17 @@ Run the data summaries in the [DataSummaries](https://github.com/grinnellm/DataS
     1. Set `makeAnimation <- TRUE` in "Summary.R".
     1. Source the file "Summary.R".
     1. Note that usually `makeAnimation <- FALSE` because it takes a while to make the animation.
+       You only have to make the animation once when you update spawn data
+       (if `makeAnimation <- FALSE`, the script uses the animation from the previous run,
+       which is saved in "./DataSummaries/Animations".
+       
 1. Production mode.
     1. Comment out the line `rm(list = ls())` in "Summary.R".
     1. Set `makeAnimation <- TRUE` in "Summary.R".
     1. Source the file "RunSummaries.R.
     1. Note that "HG" is run twice so that the animation is correct. 
-       There is a weird bug that adds an empty first page to the animation in the first SAR; running HG twice fixes this.
+       There is a weird bug that adds an empty first page to the animation in the first SAR;
+       running HG twice fixes this.
 
 ## Compile the data summary reports
 
