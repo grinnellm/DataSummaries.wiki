@@ -69,21 +69,22 @@ Run the data summaries in the [DataSummaries](https://github.com/grinnellm/DataS
     1. Test run with HG (i.e., set `region <- "HG"` in "Summary.R").
     1. Source the file "Summary.R".
 1. Make the animation.
-    1. Set `makeAnimation <- FALSE` in "Summary.R".
+    1. Set `makeAnimation <- TRUE` in "Summary.R".
     1. Source the file "Summary.R".
+    1. Note that usually `makeAnimation <- FALSE` because it takes a while to make the animation.
 1. Production mode.
     1. Comment out the line `rm(list = ls())` in "Summary.R".
+    1. Set `makeAnimation <- TRUE` in "Summary.R".
     1. Source the file "RunSummaries.R.
     1. Note that "HG" is run twice so that the animation is correct. 
-    There is a weird bug that adds an empty first page to the animation in the first SAR;
-    running HG twice fixes this.
+       There is a weird bug that adds an empty first page to the animation in the first SAR; running HG twice fixes this.
 
 ## Compile the data summary reports
 
 Compile the data summary reports in the [Reports](https://github.com/grinnellm/Reports) repo.
 
 1. In this step, you can use 32- or 64-bit R and you can use RStudio.
-  (We are no longer linking with the 32-bit MS Access databases.)
+   (We are no longer linking with the 32-bit MS Access databases.)
 1. For help with debugging tinytex, check this [help page](https://yihui.org/tinytex/).
 1. Test run.
     1. Test run with HG (i.e., set `regName <- "HG"` in "DataSummary.rnw").
