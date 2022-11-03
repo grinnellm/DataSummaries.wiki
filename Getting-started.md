@@ -1,7 +1,10 @@
 # Overview
 
 This wiki describes the steps to run the Pacific Herring data summaries.
-The first part grabs the data from the databases and creates the tables, figures, and data for each SAR.
+**Read this wiki before you start.**
+The first part grabs the data from the databases and creates the tables, figures, and data for each SAR,
+which are used in the next step to make the data summary report.
+In addition, it creates the input data file for the Pacific Herring statistical catch-age model.
 This is done by the [DataSummaries](https://github.com/grinnellm/DataSummaries) repo.
 The second part compiles the data summary report as a PDF for each SAR.
 This is done in the [Reports](https://github.com/grinnellm/Reports) repo.
@@ -9,6 +12,10 @@ Another repo is required, [HerringFunctions](https://github.com/grinnellm/Herrin
 Fork or clone these repos on your machine to get started.
 Put them all in the same root folder, for example "C:\[path\to\repos]\".
 You will need one more folder in this root called "Data" which is **not** under version control.
+Get the files and folders that go in the "Data" folder from someone (me).
+This folder is not under version control for two reasons:
+it contains data that may have privacy concerns and it has some large files.
+
 Thus there should be four folders here: 
 
 1. "C:\[path\to\repos]\DataSummaries",
@@ -16,10 +23,8 @@ Thus there should be four folders here:
 1. "C:\[path\to\repos]\HerringFunctions", and
 1. "C:\[path\to\repos]\Data".
 
-Note: ask someone (me) to give you the files and folders that go in the "Data" folder.
-This folder is not under version control for two reasons:
-it contains data that may have privacy concerns, and
-it has some very large files.
+Note: if you make the Pacific Herring stock assessment Science Response document,
+you should also have the [herringsr](https://github.com/pbs-assess/herringsr) repo in this same root folder.
 
 Once you have these folders you are ready to start working on the process to make the data summaries.
 Note that this "set up" process can take a while, usually because of issues around MS Access drivers and 32- vs 64-bit programs.
@@ -46,6 +51,9 @@ Find and link the respective backend databases on your machine, and click throug
 
 Install R-4.3.1 on your machine. 
 This is the last version to include a 32-bit version of R.
+Use `devtools::install_github()` to load the [pbs-assess](https://github.com/pbs-assess) packages
+and the [SpawnIndex](https://github.com/grinnellm/SpawnIndex) package.
+Alternatively, clone the repos and then `build` them on your machine.
 
 ### RStudio
 
@@ -55,4 +63,33 @@ if this isn't working for you, you may have to run the data summaries in the R G
 
 ## Run the data summaries
 
+Run the data summaries in the [DataSummaries](https://github.com/grinnellm/DataSummaries) repo.
+
+1. Test run.
+  1. Test run with HG (i.e., set `region <- "HG"` in "Summary.R").
+  1. Source the file "Summary.R".
+1. Make the animation.
+  1. Set `makeAnimation <- FALSE` in "Summary.R".
+  1. Source the file "Summary.R".
+1. Production mode.
+  1. Comment out the line `rm(list = ls())` in "Summary.R".
+  1. Source the file "RunSummaries.R.
+  1. Note that "HG" is run twice so that the animation is correct. 
+  There is a weird bug that adds an empty first page to the animation in the first SAR;
+  running HG twice fixes this.
+
 ## Compile the data summary reports
+
+Compile the data summary reports in the [Reports](https://github.com/grinnellm/Reports) repo.
+
+1. In this step, you can use 32- or 64-bit R and you can use RStudio.
+  (We are no longer linking with the 32-bit MS Access databases.)
+1. For help with debugging tinytex, check this [help page](https://yihui.org/tinytex/).
+1. Test run.
+  1. Test run with HG (i.e., set `regName <- "HG"` in "DataSummary.rnw").
+  1. Click the "Compile PDF" button for "DataSummary.rnw".
+  1. Should make a PDF in "./Reports" called "DataSummary.pdf".
+1. Production mode.
+  1. Source the file "MakeSummaries.R".
+  1. Should make one PDF for each SAR in the corresponding "./Reports/[Year]" folder.
+  1. Do not add the new PDFs to the repo until they have been read by Marisa.
