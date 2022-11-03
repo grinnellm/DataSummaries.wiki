@@ -1,4 +1,4 @@
-# Getting started
+# Overview
 
 This wiki describes the steps to run the Pacific Herring data summaries.
 The first part grabs the data from the databases and creates the tables, figures, and data for each SAR.
@@ -17,6 +17,9 @@ Thus there should be four folders here:
 1. "C:\[path\to\repos]\Data".
 
 Note: ask someone (me) to give you the files and folders that go in the "Data" folder.
+This folder is not under version control for two reasons:
+it contains data that may have privacy concerns, and
+it has some very large files.
 
 Once you have these folders you are ready to start working on the process to make the data summaries.
 Note that this "set up" process can take a while, usually because of issues around MS Access drivers and 32- vs 64-bit programs.
