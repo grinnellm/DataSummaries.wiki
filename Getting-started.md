@@ -1,13 +1,17 @@
 # Overview
 
-This wiki describes the steps to run the Pacific Herring data summaries.
+This wiki describes the steps to make the Pacific Herring data summaries.
 **Read this wiki before you start.**
-The first part grabs the data from the databases and creates the tables, figures, and data for each SAR,
+There are two main parts:
+
+1. Grab the data from the databases and creates the tables, figures, and data for each SAR,
 which are used in the next step to make the data summary report.
 In addition, it creates the input data file for the Pacific Herring statistical catch-age model.
 This is done by the [DataSummaries](https://github.com/grinnellm/DataSummaries) repo.
-The second part compiles the data summary report as a PDF for each SAR.
-This is done in the [Reports](https://github.com/grinnellm/Reports) repo.
+
+1. Compile the data summary report as a PDF for each SAR.
+This is done by the [Reports](https://github.com/grinnellm/Reports) repo.
+
 Another repo is required, [HerringFunctions](https://github.com/grinnellm/HerringFunctions).
 Fork or clone these repos on your machine to get started.
 Put them all in the same root folder, for example "C:\[path\to\repos]\".
