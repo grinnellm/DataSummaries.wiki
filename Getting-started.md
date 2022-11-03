@@ -94,8 +94,9 @@ Compile the data summary reports in the [Reports](https://github.com/grinnellm/R
 1. Test run.
     1. Test run with HG (i.e., set `regName <- "HG"` in "DataSummary.rnw").
     1. Click the "Compile PDF" button for "DataSummary.rnw".
-    1. Should make a PDF in "./Reports" called "DataSummary.pdf".
+    1. This will generate a PDF in "./Reports" called "DataSummary.pdf".
 1. Production mode.
     1. Source the file "MakeSummaries.R".
-    1. Should make one PDF for each SAR in the corresponding "./Reports/[Year]" folder.
-    1. Do not add the new PDFs to the repo until they have been read by Marisa.
+    1. This will generate one PDF for each SAR in the corresponding "./Reports/[Year]" folder.
+1. Do not add the new PDFs to the repo until they have been vetted by Fish Management.
+    1. The [Reports](https://github.com/grinnellm/Reports) repo is public.
