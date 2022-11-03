@@ -51,6 +51,7 @@ Find and link the respective backend databases on your machine, and click throug
 
 Install R-4.3.1 on your machine. 
 This is the last version to include a 32-bit version of R.
+A 32-bit version of R is required to link with the 32-bit MS Access databases.
 Use `devtools::install_github()` to load the [pbs-assess](https://github.com/pbs-assess) packages
 and the [SpawnIndex](https://github.com/grinnellm/SpawnIndex) package.
 Alternatively, clone the repos and then `build` them on your machine.
