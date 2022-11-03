@@ -66,8 +66,8 @@ if this isn't working for you, you may have to run the data summaries in the R G
 Run the data summaries in the [DataSummaries](https://github.com/grinnellm/DataSummaries) repo.
 
 1. Test run.
-  1. Test run with HG (i.e., set `region <- "HG"` in "Summary.R").
-  1. Source the file "Summary.R".
+    1. Test run with HG (i.e., set `region <- "HG"` in "Summary.R").
+    1. Source the file "Summary.R".
 1. Make the animation.
   1. Set `makeAnimation <- FALSE` in "Summary.R".
   1. Source the file "Summary.R".
