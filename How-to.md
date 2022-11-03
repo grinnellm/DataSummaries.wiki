@@ -1,3 +1,5 @@
+# Getting started
+
 This wiki describes the steps to run the Pacific Herring data summaries.
 The first part grabs the data from the databases and creates the tables, figures, and data for each SAR.
 This is done by the [DataSummaries](https://github.com/grinnellm/DataSummaries) repo.
@@ -20,12 +22,14 @@ Once you have these folders you are ready to start working on the process to mak
 Note that this "set up" process can take a while, usually because of issues around MS Access drivers and 32- vs 64-bit programs.
 This causes issues because the databases are 32-bit but most programs are now 64-bit by default.
 
-# Get 32-bit MS Office
+# Main steps
 
-# Get the Pacific Herring databases
+## Get 32-bit MS Office
 
-# Get R-4.1.3 (32-bit)
+## Get the Pacific Herring databases
 
-# Run the data summaries
+## Get R-4.1.3 (32-bit)
 
-# Compile the data summary reports
+## Run the data summaries
+
+## Compile the data summary reports
