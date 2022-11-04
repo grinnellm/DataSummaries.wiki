@@ -36,7 +36,9 @@ Note: if you make the Pacific Herring
 stock assessment Science Response document,
 you should also have the
 [herringsr](https://github.com/pbs-assess/herringsr)
-repo in this same root folder.
+repo in this same root folder: "C:/[path/to/repos]/herringsr".
+From now on, I will refer to "C:/[path/to/repos]/" as "./", so
+"C:/[path/to/repos]/herringsr" is the same as "./herringsr".
 
 Once you have these folders you are ready to start working
 on the process to make the data summaries.
@@ -74,10 +76,10 @@ You can tell RStudio to use 32-bit R in
 Some versions of RStudio have issues connecting with the databases;
 if you are having issues, run the data summaries in the R Gui.
 
-## Get the Pacific Herring databases
+## Get the databases
 
-Get the databases from "H:/" and copy them to
-"C:/[path/to/repos]/Data/Local".
+Get the Pacific Herring databases from "H:/" and
+copy them to "./Data/Local".
 Then open the frontend ("HSA_Program_v6.2.mdb"),
 and link the backend databases:
 biosamples, catch, locations, and spawn.
@@ -131,7 +133,7 @@ when you run the data summaries.**
        There is a weird bug that adds an empty first page
        to the animation in the first run; running HG twice fixes this.
 
-## Compile the data summary reports
+## Compile the reports
 
 Compile the data summary reports in the
 [Reports](https://github.com/grinnellm/Reports) repo.
