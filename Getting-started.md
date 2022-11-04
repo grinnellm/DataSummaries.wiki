@@ -179,3 +179,6 @@ Do not add the new PDFs to the repo until they have been vetted.
 1. Check the GitHub repo before you push if you are in doubt (e.g., A10).
 1. Do not add PDFs to the GitHub repo until you are sure they are final
    because keeping PDFs in version control uses a lot of data.
+   For example, add the line "[Year]/" to ".gitignore" until the PDFs are final
+   where "[Year]" is say, "2023" for the 2023 data summary
+   (check the file to see an example).
