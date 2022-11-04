@@ -21,9 +21,9 @@ Fork or clone these repos on your machine to get started.
 Put them all in the same root folder, for example "C:/[path/to/repos]/".
 You will need one more folder in this root called
 "Data" which is **not** under version control.
-Get the files and folders that go in the "Data" folder from someone (me).
-This folder is not under version control for two reasons:
-it contains data that may have privacy concerns and it has some large files.
+Get the files and folders that go in the "Data" folder from someone (i.e., me).
+This folder is not under version control because
+it contains data that has privacy restrictions and it has some large files.
 
 Thus you should have the following folders: 
 
@@ -36,7 +36,7 @@ Thus you should have the following folders:
 1. "C:/[path/to/repos]/Data".
 
 Note: if you make the Pacific Herring
-stock assessment Science Response document,
+stock assessment Science Response (SR) document,
 you should also have the
 [herringsr](https://github.com/pbs-assess/herringsr)
 repo in this same root folder: "C:/[path/to/repos]/herringsr".
