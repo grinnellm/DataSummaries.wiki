@@ -101,12 +101,14 @@ Run the data summaries in the [DataSummaries](https://github.com/grinnellm/DataS
 Compile the data summary reports in the [Reports](https://github.com/grinnellm/Reports) repo.
 Note that the default "year" used in the data summary report
 is the maximum value of `yrRange` from "Summary.R".
-Although reports are not the same for each SAR
-Most of the report is generated automatically, but
-there are a few parts need to be written (by hand) each year.
-These are found in "./Reports/RegionalText/[Year]/[SAR]/";
-look in the report to see where they appear, and
-copy the files from the previous year to get started.
+Reports are not the same for each SAR:
+some SARs have additional tables and figures,
+and the text in some sections varies for each SAR.
+Thus, most of the report is generated automatically but
+there are a few sections that need to be written (by hand) each year.
+These are found in "./Reports/RegionalText/[Year]/[SAR]/".
+Look in the report to see where this custom text appears, and
+use the "*.tex" files in "./Reports/RegionalText/Templates" to get started.
 
 1. In this step, you can use 32- or 64-bit R and you can use RStudio.
    (We are no longer linking with the 32-bit MS Access databases.)
