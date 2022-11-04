@@ -100,8 +100,11 @@ click through the options (it can take a while).
 Run the data summaries in the
 [DataSummaries](https://github.com/grinnellm/DataSummaries) repo.
 This step links to the databases and grabs the data:
-biosamples, catch, locations, and spawn.
-It also calculates the spawn index using the
+biological data such as weight- and length-at-age,
+catch data,
+location information,
+as well as spawn data.
+It also calculates the spawn index (i.e., relative abundance) using the
 [SpawnIndex](https://github.com/grinnellm/SpawnIndex) package.
 Output includes tables ("\*.tex"), figures ("\*.png"), and data ("\*.RData")
 that is used to create the report in the next step.
@@ -179,6 +182,6 @@ Do not add the new PDFs to the repo until they have been vetted.
    Check the GitHub repo before you push if you are in doubt.
 1. Do not add PDFs to the GitHub repo until you are sure they are final
    because keeping PDFs in version control uses a lot of data.
-   For example, add the line "[Year]/" to ".gitignore" until the PDFs are final
+   For example, add the line "[Year]/" to ".gitignore" until the PDFs are final,
    where "[Year]" is say, "2023" for the 2023 data summary reports
    (check the file to see an example).
