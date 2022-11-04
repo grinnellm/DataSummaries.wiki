@@ -28,8 +28,11 @@ it contains data that may have privacy concerns and it has some large files.
 Thus you should have the following folders: 
 
 1. "C:/[path/to/repos]/DataSummaries",
+
 1. "C:/[path/to/repos]/Reports",
+
 1. "C:/[path/to/repos]/HerringFunctions", and
+
 1. "C:/[path/to/repos]/Data".
 
 Note: if you make the Pacific Herring
@@ -116,7 +119,8 @@ when you run the data summaries.**
     1. Test run with the Haida Gwaii SAR
        (i.e., set `region <- "HG"` in "Summary.R").
     1. Source the file "Summary.R".
-1. Make the animation.
+
+1. Make the spawn animation.
     1. Set `makeAnimation <- TRUE` in "Summary.R".
     1. Source the file "Summary.R".
     1. Note that usually `makeAnimation <- FALSE` because
@@ -125,7 +129,7 @@ when you run the data summaries.**
        (if `makeAnimation <- FALSE`, the script uses the animation from the previous run,
        which is saved in "./DataSummaries/Animations".
        
-1. Production mode.
+1. Production.
     1. Comment out the line `rm(list = ls())` in "Summary.R".
     1. Set `makeAnimation <- TRUE` in "Summary.R".
     1. Source the file "RunSummaries.R.
@@ -149,23 +153,29 @@ These are found in "./Reports/RegionalText/[Year]/[SAR]/".
 Look in the report to see where this custom text appears, and
 use the "\*.tex" files in "./Reports/RegionalText/Templates" to get started.
 
-1. Because we are no longer linking with the 32-bit MS Access databases,
-   you can probably use RStudio and 64-bit R in this step.
-1. For help with debugging tinytex, check this [help page](https://yihui.org/tinytex/).
+Because we are no longer linking with the 32-bit MS Access databases,
+you can probably use RStudio and 64-bit R in this step.
+For help with debugging tinytex, check this [help page](https://yihui.org/tinytex/).
+
 1. Test run.
     1. Test run with HG (i.e., set `regName <- "HG"` in "DataSummary.rnw").
     1. Click the "Compile PDF" button for "DataSummary.rnw".
     1. This will generate a PDF in "./Reports" called "DataSummary.pdf".
-1. Production mode.
+
+1. Production.
     1. Source the file "MakeSummaries.R".
     1. This will generate one PDF for each SAR
        in the corresponding "./Reports/[Year]" folder.
-1. Do not add the new PDFs to the repo until they have been vetted.
-    1. Data must be checked for privacy concerns.
-    1. Content and text should be checked by Fish Management.
-    1. The [Reports](https://github.com/grinnellm/Reports) repo is public, but
-       you can control what goes on GitHub using the ".gitignore" file.
-       For example, special area A10 does not go on GitHub.
-    1. Check the GitHub repo before you push if you are in doubt (e.g., A10).
-    1. Do not add PDFs to the GitHub repo until you are sure they are final
-       because keeping PDFs in version control uses a lot of data.
+
+### Privacy
+
+Do not add the new PDFs to the repo until they have been vetted.
+
+1. Data must be checked for privacy concerns.
+1. Content and text should be checked by Fish Management.
+1. The [Reports](https://github.com/grinnellm/Reports) repo is public, but
+   you can control what goes on GitHub using the ".gitignore" file.
+   For example, special area A10 does not go on GitHub.
+1. Check the GitHub repo before you push if you are in doubt (e.g., A10).
+1. Do not add PDFs to the GitHub repo until you are sure they are final
+   because keeping PDFs in version control uses a lot of data.
