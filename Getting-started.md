@@ -2,21 +2,25 @@
 
 This wiki describes the steps to make the Pacific Herring data summaries.
 **Read this wiki before you start.**
-There are two main parts:
+After getting the required programs,
+there are two main parts to creating the data summaries:
 
 1. Grab the data from the databases and creates the tables, figures, and data
 for each stock assessment region (SAR),
 which are used in the next step to make the data summary report.
-In addition, it creates the input data file for the Pacific Herring statistical catch-age (SCA) model.
+In addition, it creates the input data file for the
+Pacific Herring statistical catch-age (SCA) model.
 This is done in the [DataSummaries](https://github.com/grinnellm/DataSummaries) repo.
 
 1. Compile the data summary report as a PDF for each SAR.
 This is done in the [Reports](https://github.com/grinnellm/Reports) repo.
 
-Another repo is required, [HerringFunctions](https://github.com/grinnellm/HerringFunctions).
+Another repo is required,
+[HerringFunctions](https://github.com/grinnellm/HerringFunctions).
 Fork or clone these repos on your machine to get started.
 Put them all in the same root folder, for example "C:/[path/to/repos]/".
-You will need one more folder in this root called "Data" which is **not** under version control.
+You will need one more folder in this root called
+"Data" which is **not** under version control.
 Get the files and folders that go in the "Data" folder from someone (me).
 This folder is not under version control for two reasons:
 it contains data that may have privacy concerns and it has some large files.
@@ -28,31 +32,43 @@ Thus there should be four folders here:
 1. "C:/[path/to/repos]/HerringFunctions", and
 1. "C:/[path/to/repos]/Data".
 
-Note: if you make the Pacific Herring stock assessment Science Response document,
-you should also have the [herringsr](https://github.com/pbs-assess/herringsr) repo in this same root folder.
+Note: if you make the Pacific Herring
+stock assessment Science Response document,
+you should also have the
+[herringsr](https://github.com/pbs-assess/herringsr)
+repo in this same root folder.
 
-Once you have these folders you are ready to start working on the process to make the data summaries.
+Once you have these folders you are ready to start working
+on the process to make the data summaries.
 Note that this "set up" process can take a while,
 usually because of issues around MS Access drivers and 32- vs 64-bit programs.
-This causes issues because the databases are 32-bit but most programs are now 64-bit by default.
-We will have some problems when 32-bit versions are no longer supported.
+This causes issues because the databases are 32-bit
+but most programs are now 64-bit by default.
+Long term, we will likely have more problems when
+32-bit versions are no longer supported.
 
 # Steps
 
 ## Get 32-bit MS Office
 
-This is required to link R with the databases because the herring databases use 32-bit MS Access.
-To open them via R you need 32-bit drivers, which are included in 32-bit MS Office.
-Get 32-bit MS Office 365 from the Software center; you may need to request this from IT.
+This is required to link R with the databases because
+the herring databases use 32-bit MS Access.
+To open them via R you need 32-bit drivers,
+which are included in 32-bit MS Office.
+Get 32-bit MS Office 365 from the Software center;
+you may need to request this from IT.
 
 ## Get the Pacific Herring databases
 
-Get the databases from "H:/" and copy them to "C:/[path/to/repos]/Data/Local".
-Then open the frontend ("HSA_Program_v6.2.mdb"), and link the backend databases:
+Get the databases from "H:/" and copy them to
+"C:/[path/to/repos]/Data/Local".
+Then open the frontend ("HSA_Program_v6.2.mdb"),
+and link the backend databases:
 biosamples, catch, locations, and spawn.
 MS Access will give a message that the backends are not linked, and
 ask if you want to link them all automatically.
-Click "No", and then MS Access will ask you to find the backend in your folders.
+Click "No", and then MS Access will ask you
+to find the backend in your folders.
 Find and link the respective backend databases on your machine, and
 click through the options (it can take a while).
 
@@ -61,7 +77,8 @@ click through the options (it can take a while).
 Install R-4.3.1 on your machine. 
 This is the last version to include a 32-bit version of R.
 A 32-bit version of R is required to link with the 32-bit MS Access databases.
-Use `devtools::install_github()` to load the [pbs-assess](https://github.com/pbs-assess) packages
+Use `devtools::install_github()` to load the
+[pbs-assess](https://github.com/pbs-assess) packages
 and the [SpawnIndex](https://github.com/grinnellm/SpawnIndex) package.
 Alternatively, clone the repos and then `build` them on your machine.
 
@@ -75,7 +92,8 @@ if you are having issues, run the data summaries in the R Gui.
 
 ## Run the data summaries
 
-Run the data summaries in the [DataSummaries](https://github.com/grinnellm/DataSummaries) repo.
+Run the data summaries in the
+[DataSummaries](https://github.com/grinnellm/DataSummaries) repo.
 This step creates tables ("\*.tex"), figures ("\*.png"), and data ("\*.RData")
 for the report in the next step.
 In addition, it creates input data files for the SCA model ("\*.dat").
@@ -86,7 +104,8 @@ In addition, it creates input data files for the SCA model ("\*.dat").
 1. Make the animation.
     1. Set `makeAnimation <- TRUE` in "Summary.R".
     1. Source the file "Summary.R".
-    1. Note that usually `makeAnimation <- FALSE` because it takes a while to make the animation.
+    1. Note that usually `makeAnimation <- FALSE` because
+       it takes a while to make the animation.
        You only have to make the animation once when you update spawn data
        (if `makeAnimation <- FALSE`, the script uses the animation from the previous run,
        which is saved in "./DataSummaries/Animations".
@@ -96,12 +115,13 @@ In addition, it creates input data files for the SCA model ("\*.dat").
     1. Set `makeAnimation <- TRUE` in "Summary.R".
     1. Source the file "RunSummaries.R.
     1. Note that "HG" is run twice so that the animation is correct. 
-       There is a weird bug that adds an empty first page to the animation in the first SAR;
-       running HG twice fixes this.
+       There is a weird bug that adds an empty first page
+       to the animation in the first run; running HG twice fixes this.
 
 ## Compile the data summary reports
 
-Compile the data summary reports in the [Reports](https://github.com/grinnellm/Reports) repo.
+Compile the data summary reports in the
+[Reports](https://github.com/grinnellm/Reports) repo.
 This step creates the PDFs that contain information from the previous step.
 Note that the default "year" used in the data summary report
 is the maximum value of `yrRange` from "Summary.R".
@@ -114,8 +134,8 @@ These are found in "./Reports/RegionalText/[Year]/[SAR]/".
 Look in the report to see where this custom text appears, and
 use the "\*.tex" files in "./Reports/RegionalText/Templates" to get started.
 
-1. In this step, you can use 32- or 64-bit R and you can use RStudio.
-   (We are no longer linking with the 32-bit MS Access databases.)
+1. Because we are no longer linking with the 32-bit MS Access databases,
+   you can probably use RStudio and 64-bit R in this step.
 1. For help with debugging tinytex, check this [help page](https://yihui.org/tinytex/).
 1. Test run.
     1. Test run with HG (i.e., set `regName <- "HG"` in "DataSummary.rnw").
@@ -123,7 +143,8 @@ use the "\*.tex" files in "./Reports/RegionalText/Templates" to get started.
     1. This will generate a PDF in "./Reports" called "DataSummary.pdf".
 1. Production mode.
     1. Source the file "MakeSummaries.R".
-    1. This will generate one PDF for each SAR in the corresponding "./Reports/[Year]" folder.
+    1. This will generate one PDF for each SAR
+       in the corresponding "./Reports/[Year]" folder.
 1. Do not add the new PDFs to the repo until they have been vetted.
     1. Data must be checked for privacy concerns.
     1. Content and text should be checked by Fish Management.
