@@ -175,10 +175,10 @@ Do not add the new PDFs to the repo until they have been vetted.
 1. Content and text should be checked by Fish Management.
 1. The [Reports](https://github.com/grinnellm/Reports) repo is public, but
    you can control what goes on GitHub using the ".gitignore" file.
-   For example, special area A10 does not go on GitHub.
-1. Check the GitHub repo before you push if you are in doubt (e.g., A10).
+   For example, special area A10 does not go on the GitHub repo.
+   Check the GitHub repo before you push if you are in doubt.
 1. Do not add PDFs to the GitHub repo until you are sure they are final
    because keeping PDFs in version control uses a lot of data.
    For example, add the line "[Year]/" to ".gitignore" until the PDFs are final
-   where "[Year]" is say, "2023" for the 2023 data summary
+   where "[Year]" is say, "2023" for the 2023 data summary reports
    (check the file to see an example).
