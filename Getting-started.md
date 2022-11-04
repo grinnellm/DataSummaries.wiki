@@ -2,7 +2,7 @@
 
 This wiki describes the steps to make the Pacific Herring data summaries.
 **Read this wiki before you start.**
-After getting the required programs and data,
+After you install the necessary programs and get the data,
 there are two main parts to creating the data summaries:
 
 1. Grab the data from the databases and creates the tables, figures, and data
@@ -25,7 +25,7 @@ Get the files and folders that go in the "Data" folder from someone (me).
 This folder is not under version control for two reasons:
 it contains data that may have privacy concerns and it has some large files.
 
-Thus there should be four folders here: 
+Thus you should have the following folders: 
 
 1. "C:/[path/to/repos]/DataSummaries",
 1. "C:/[path/to/repos]/Reports",
@@ -40,12 +40,10 @@ repo in this same root folder.
 
 Once you have these folders you are ready to start working
 on the process to make the data summaries.
-Note that this "set up" process can take a while,
+Note that the "set up" process can take a while,
 usually because of issues around MS Access drivers and 32- vs 64-bit programs.
 This causes issues because the databases are 32-bit
 but most programs are now 64-bit by default.
-Long term, we will likely have more problems when
-32-bit versions are no longer supported.
 
 # Programs and data
 
@@ -57,20 +55,6 @@ To open them via R you need 32-bit drivers,
 which are included in 32-bit MS Office.
 Get 32-bit MS Office 365 from the Software center;
 you may need to request this from IT.
-
-## Get the Pacific Herring databases
-
-Get the databases from "H:/" and copy them to
-"C:/[path/to/repos]/Data/Local".
-Then open the frontend ("HSA_Program_v6.2.mdb"),
-and link the backend databases:
-biosamples, catch, locations, and spawn.
-MS Access will give a message that the backends are not linked, and
-ask if you want to link them all automatically.
-Click "No", and then MS Access will ask you
-to find the backend in your folders.
-Find and link the respective backend databases on your machine, and
-click through the options (it can take a while).
 
 ## Get R-4.1.3 (32-bit)
 
@@ -90,14 +74,32 @@ You can tell RStudio to use 32-bit R in
 Some versions of RStudio have issues connecting with the databases;
 if you are having issues, run the data summaries in the R Gui.
 
+## Get the Pacific Herring databases
+
+Get the databases from "H:/" and copy them to
+"C:/[path/to/repos]/Data/Local".
+Then open the frontend ("HSA_Program_v6.2.mdb"),
+and link the backend databases:
+biosamples, catch, locations, and spawn.
+MS Access will give a message that the backends are not linked, and
+ask if you want to link them all automatically.
+Click "No", and then MS Access will ask you
+to find the backend in your folders.
+Find and link the respective backend databases on your machine, and
+click through the options (it can take a while).
+
 # Data summaries
 
 ## Run the data summaries
 
 Run the data summaries in the
 [DataSummaries](https://github.com/grinnellm/DataSummaries) repo.
-This step creates tables ("\*.tex"), figures ("\*.png"), and data ("\*.RData")
-for the report in the next step.
+This step links to the databases and grabs the data:
+biosamples, catch, locations, and spawn.
+It also calculates the spawn index using the
+[SpawnIndex](https://github.com/grinnellm/SpawnIndex) package.
+Output includes tables ("\*.tex"), figures ("\*.png"), and data ("\*.RData")
+that is used to create the report in the next step.
 In addition, it creates input data files for the SCA model ("\*.dat").
 Note that this output data is not on the GitHub repo;
 you have to run the data summary on your machine to do the next step.
