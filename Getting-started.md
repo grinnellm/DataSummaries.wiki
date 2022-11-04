@@ -2,7 +2,7 @@
 
 This wiki describes the steps to make the Pacific Herring data summaries.
 **Read this wiki before you start.**
-After getting the required programs,
+After getting the required programs and data,
 there are two main parts to creating the data summaries:
 
 1. Grab the data from the databases and creates the tables, figures, and data
@@ -47,7 +47,7 @@ but most programs are now 64-bit by default.
 Long term, we will likely have more problems when
 32-bit versions are no longer supported.
 
-# Steps
+# Programs and data
 
 ## Get 32-bit MS Office
 
@@ -90,6 +90,8 @@ You can tell RStudio to use 32-bit R in
 Some versions of RStudio have issues connecting with the databases;
 if you are having issues, run the data summaries in the R Gui.
 
+# Data summaries
+
 ## Run the data summaries
 
 Run the data summaries in the
@@ -97,9 +99,12 @@ Run the data summaries in the
 This step creates tables ("\*.tex"), figures ("\*.png"), and data ("\*.RData")
 for the report in the next step.
 In addition, it creates input data files for the SCA model ("\*.dat").
+Note that this output data is not on the GitHub repo;
+you have to run the data summary on your machine to do the next step.
 
 1. Test run.
-    1. Test run with HG (i.e., set `region <- "HG"` in "Summary.R").
+    1. Test run with the Haida Gwaii SAR
+       (i.e., set `region <- "HG"` in "Summary.R").
     1. Source the file "Summary.R".
 1. Make the animation.
     1. Set `makeAnimation <- TRUE` in "Summary.R".
