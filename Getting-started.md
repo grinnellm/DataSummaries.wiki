@@ -4,7 +4,8 @@ This wiki describes the steps to make the Pacific Herring data summaries.
 **Read this wiki before you start.**
 There are two main parts:
 
-1. Grab the data from the databases and creates the tables, figures, and data for each SAR,
+1. Grab the data from the databases and creates the tables, figures, and data
+for each stock assessment region (SAR),
 which are used in the next step to make the data summary report.
 In addition, it creates the input data file for the Pacific Herring statistical catch-age model.
 This is done by the [DataSummaries](https://github.com/grinnellm/DataSummaries) repo.
@@ -14,7 +15,7 @@ This is done by the [Reports](https://github.com/grinnellm/Reports) repo.
 
 Another repo is required, [HerringFunctions](https://github.com/grinnellm/HerringFunctions).
 Fork or clone these repos on your machine to get started.
-Put them all in the same root folder, for example "C:\[path\to\repos]\".
+Put them all in the same root folder, for example "C:/[path/to/repos]/".
 You will need one more folder in this root called "Data" which is **not** under version control.
 Get the files and folders that go in the "Data" folder from someone (me).
 This folder is not under version control for two reasons:
@@ -22,16 +23,17 @@ it contains data that may have privacy concerns and it has some large files.
 
 Thus there should be four folders here: 
 
-1. "C:\[path\to\repos]\DataSummaries",
-1. "C:\[path\to\repos]\Reports",
-1. "C:\[path\to\repos]\HerringFunctions", and
-1. "C:\[path\to\repos]\Data".
+1. "C:/[path/to/repos]/DataSummaries",
+1. "C:/[path/to/repos]/Reports",
+1. "C:/[path/to/repos]/HerringFunctions", and
+1. "C:/[path/to/repos]/Data".
 
 Note: if you make the Pacific Herring stock assessment Science Response document,
 you should also have the [herringsr](https://github.com/pbs-assess/herringsr) repo in this same root folder.
 
 Once you have these folders you are ready to start working on the process to make the data summaries.
-Note that this "set up" process can take a while, usually because of issues around MS Access drivers and 32- vs 64-bit programs.
+Note that this "set up" process can take a while,
+usually because of issues around MS Access drivers and 32- vs 64-bit programs.
 This causes issues because the databases are 32-bit but most programs are now 64-bit by default.
 We will have some problems when 32-bit versions are no longer supported.
 
@@ -45,11 +47,14 @@ Get 32-bit MS Office 365 from the Software center; you may need to request this 
 
 ## Get the Pacific Herring databases
 
-Get the databases from "H:\" and copy them to "C:\[path\to\repos]\Data\Local".
-Then open the frontend ("HSA_Program_v6.2.mdb"), and link the backend databases: biosamples, catch, locations, and spawn.
-MS Access will give a message that the backends are not linked, and ask if you want to link them all automatically.
+Get the databases from "H:/" and copy them to "C:/[path/to/repos]/Data/Local".
+Then open the frontend ("HSA_Program_v6.2.mdb"), and link the backend databases:
+biosamples, catch, locations, and spawn.
+MS Access will give a message that the backends are not linked, and
+ask if you want to link them all automatically.
 Click "No", and then MS Access will ask you to find the backend in your folders.
-Find and link the respective backend databases on your machine, and click through the options (it can take a while).
+Find and link the respective backend databases on your machine, and
+click through the options (it can take a while).
 
 ## Get R-4.1.3 (32-bit)
 
@@ -63,7 +68,8 @@ Alternatively, clone the repos and then `build` them on your machine.
 ### RStudio
 
 I am able to run the data summaries using RStudio version 2022.07.1+554.
-You can tell RStudio to use 32-bit R in `Tools > Global options > General > R version > Choose a specific version > Browse`.
+You can tell RStudio to use 32-bit R in
+`Tools > Global options > General > R version > Choose a specific version > Browse`.
 Some versions of RStudio have issues connecting with the databases;
 if you are having issues, run the data summaries in the R Gui.
 
@@ -93,6 +99,14 @@ Run the data summaries in the [DataSummaries](https://github.com/grinnellm/DataS
 ## Compile the data summary reports
 
 Compile the data summary reports in the [Reports](https://github.com/grinnellm/Reports) repo.
+Note that the default "year" used in the data summary report
+is the maximum value of `yrRange` from "Summary.R".
+Although reports are not the same for each SAR
+Most of the report is generated automatically, but
+there are a few parts need to be written (by hand) each year.
+These are found in "./Reports/RegionalText/[Year]/[SAR]/";
+look in the report to see where they appear, and
+copy the files from the previous year to get started.
 
 1. In this step, you can use 32- or 64-bit R and you can use RStudio.
    (We are no longer linking with the 32-bit MS Access databases.)
@@ -104,5 +118,7 @@ Compile the data summary reports in the [Reports](https://github.com/grinnellm/R
 1. Production mode.
     1. Source the file "MakeSummaries.R".
     1. This will generate one PDF for each SAR in the corresponding "./Reports/[Year]" folder.
-1. Do not add the new PDFs to the repo until they have been vetted by Fish Management.
+1. Do not add the new PDFs to the repo until they have been vetted.
+    1. Data must be vetted for privacy concerns.
+    1. Content and text should be vetted by Fish Management.
     1. The [Reports](https://github.com/grinnellm/Reports) repo is public.
