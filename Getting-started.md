@@ -76,9 +76,9 @@ if you are having issues, run the data summaries in the R Gui.
 ## Run the data summaries
 
 Run the data summaries in the [DataSummaries](https://github.com/grinnellm/DataSummaries) repo.
-This step creates tables ("*.tex"), figures ("*.png"), and data ("*.RData")
+This step creates tables ("\*.tex"), figures ("\*.png"), and data ("\*.RData")
 for the report in the next step.
-In addition, it creates input data files for the SCA model ("*.dat").
+In addition, it creates input data files for the SCA model ("\*.dat").
 
 1. Test run.
     1. Test run with HG (i.e., set `region <- "HG"` in "Summary.R").
@@ -112,7 +112,7 @@ Thus, most of the report is generated automatically but
 there are a few sections that need to be written (by hand) each year.
 These are found in "./Reports/RegionalText/[Year]/[SAR]/".
 Look in the report to see where this custom text appears, and
-use the "*.tex" files in "./Reports/RegionalText/Templates" to get started.
+use the "\*.tex" files in "./Reports/RegionalText/Templates" to get started.
 
 1. In this step, you can use 32- or 64-bit R and you can use RStudio.
    (We are no longer linking with the 32-bit MS Access databases.)
