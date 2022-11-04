@@ -7,11 +7,11 @@ There are two main parts:
 1. Grab the data from the databases and creates the tables, figures, and data
 for each stock assessment region (SAR),
 which are used in the next step to make the data summary report.
-In addition, it creates the input data file for the Pacific Herring statistical catch-age model.
-This is done by the [DataSummaries](https://github.com/grinnellm/DataSummaries) repo.
+In addition, it creates the input data file for the Pacific Herring statistical catch-age (SCA) model.
+This is done in the [DataSummaries](https://github.com/grinnellm/DataSummaries) repo.
 
 1. Compile the data summary report as a PDF for each SAR.
-This is done by the [Reports](https://github.com/grinnellm/Reports) repo.
+This is done in the [Reports](https://github.com/grinnellm/Reports) repo.
 
 Another repo is required, [HerringFunctions](https://github.com/grinnellm/HerringFunctions).
 Fork or clone these repos on your machine to get started.
@@ -76,6 +76,9 @@ if you are having issues, run the data summaries in the R Gui.
 ## Run the data summaries
 
 Run the data summaries in the [DataSummaries](https://github.com/grinnellm/DataSummaries) repo.
+This step creates tables ("*.tex"), figures ("*.png"), and data ("*.RData")
+for the report in the next step.
+In addition, it creates input data files for the SCA model ("*.dat").
 
 1. Test run.
     1. Test run with HG (i.e., set `region <- "HG"` in "Summary.R").
@@ -99,6 +102,7 @@ Run the data summaries in the [DataSummaries](https://github.com/grinnellm/DataS
 ## Compile the data summary reports
 
 Compile the data summary reports in the [Reports](https://github.com/grinnellm/Reports) repo.
+This step creates the PDFs that contain information from the previous step.
 Note that the default "year" used in the data summary report
 is the maximum value of `yrRange` from "Summary.R".
 Reports are not the same for each SAR:
