@@ -121,6 +121,6 @@ use the "*.tex" files in "./Reports/RegionalText/Templates" to get started.
     1. Source the file "MakeSummaries.R".
     1. This will generate one PDF for each SAR in the corresponding "./Reports/[Year]" folder.
 1. Do not add the new PDFs to the repo until they have been vetted.
-    1. Data must be vetted for privacy concerns.
-    1. Content and text should be vetted by Fish Management.
+    1. Data must be checked for privacy concerns.
+    1. Content and text should be checked by Fish Management.
     1. The [Reports](https://github.com/grinnellm/Reports) repo is public.
