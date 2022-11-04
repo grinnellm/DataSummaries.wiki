@@ -103,6 +103,12 @@ that is used to create the report in the next step.
 In addition, it creates input data files for the SCA model ("\*.dat").
 Note that this output data is not on the GitHub repo;
 you have to run the data summary on your machine to do the next step.
+Finally, it creates some data files in the
+[herringsr](https://github.com/pbs-assess/herringsr)
+repo ("./herringsr/data/\*.csv").
+**For all of these outputs,
+it is good practice to compare the updated and previous versions
+when you run the data summaries.**
 
 1. Test run.
     1. Test run with the Haida Gwaii SAR
