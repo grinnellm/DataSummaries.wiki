@@ -21,7 +21,7 @@ Fork or clone these repos on your machine to get started.
 Put them all in the same root folder, for example "C:/[path/to/repos]/".
 You will need one more folder in this root called
 "Data" which is **not** under version control.
-Get the files and folders that go in the "Data" folder from someone (i.e., me).
+Get the files and folders that go in the "Data" folder from someone (e.g., me).
 This folder is not under version control because
 it contains data that has privacy restrictions and it has some large files.
 
