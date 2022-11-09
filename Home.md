@@ -43,14 +43,13 @@ repo in this same root folder: "C:/[path/to/repos]/herringsr".
 From now on, I will refer to "C:/[path/to/repos]/" as "./", so
 "C:/[path/to/repos]/herringsr" is the same as "./herringsr".
 
-Once you have these folders you are ready to start working
-on the process to make the data summaries.
+Once you have these folders, get set-up to make the data summaries.
 Note that the "set up" process can take a while,
 usually because of issues around MS Access drivers and 32- vs 64-bit programs.
 This causes issues because the databases are 32-bit
 but most programs are now 64-bit by default.
 
-# Programs and data
+# Set-up: programs and data
 
 ## Get 32-bit MS Office
 
