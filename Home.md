@@ -5,19 +5,20 @@ This wiki describes the steps to make the Pacific Herring data summaries.
 After you install the necessary programs and get the data,
 there are two main parts to creating the data summaries:
 
-1. Grab the data from the databases and creates the tables, figures, and data
-for each stock assessment region (SAR),
-which are used in the next step to make the data summary report.
-In addition, it creates the input data file for the
+1. Grab the data from the databases and
+create the tables, figures, and data
+for each stock assessment region (SAR).
+These outputs are used in the next step to make the data summary report.
+In addition, create the input data file for the
 Pacific Herring statistical catch-age (SCA) model.
 This is done in the [DataSummaries](https://github.com/grinnellm/DataSummaries) repo.
 
 1. Compile the data summary report as a PDF for each SAR.
 This is done in the [Reports](https://github.com/grinnellm/Reports) repo.
 
-Another repo is required,
+Another repository is required,
 [HerringFunctions](https://github.com/grinnellm/HerringFunctions).
-Fork or clone these repos on your machine to get started.
+Fork or clone these repositories on your machine to get started.
 Put them all in the same root folder, for example "C:/[path/to/repos]/".
 You will need one more folder in this root called
 "Data" which is **not** under version control.
@@ -39,7 +40,7 @@ Note: if you make the Pacific Herring
 stock assessment Science Response (SR) document,
 you should also have the
 [herringsr](https://github.com/pbs-assess/herringsr)
-repo in this same root folder: "C:/[path/to/repos]/herringsr".
+repository in this same root folder: "C:/[path/to/repos]/herringsr".
 From now on, I will refer to "C:/[path/to/repos]/" as "./", so
 "C:/[path/to/repos]/herringsr" is the same as "./herringsr".
 
@@ -68,7 +69,7 @@ A 32-bit version of R is required to link with the 32-bit MS Access databases.
 Use `devtools::install_github()` to load the
 [pbs-assess](https://github.com/pbs-assess) packages
 and the [SpawnIndex](https://github.com/grinnellm/SpawnIndex) package.
-Alternatively, clone the repos and then `build` them on your machine.
+Alternatively, clone the repositories and then `build` them on your machine.
 
 ### RStudio
 
@@ -112,7 +113,7 @@ Note that this output data is not on the GitHub repo;
 you have to run the data summary on your machine to do the next step.
 Finally, it creates some data files in the
 [herringsr](https://github.com/pbs-assess/herringsr)
-repo ("./herringsr/data/\*.csv").
+repository ("./herringsr/data/\*.csv").
 **For all of these outputs,
 it is good practice to compare the updated and previous versions
 when you run the data summaries.**
@@ -171,15 +172,15 @@ For help with debugging tinytex, check this [help page](https://yihui.org/tinyte
 
 ### Privacy
 
-Do not add the new PDFs to the repo until they have been vetted.
+Do not add the new PDFs to the repository until they have been vetted.
 
 1. Data must be checked for privacy concerns.
 1. Content and text should be checked by Fish Management.
-1. The [Reports](https://github.com/grinnellm/Reports) repo is public, but
+1. The [Reports](https://github.com/grinnellm/Reports) repository is public, but
    you can control what goes on GitHub using the ".gitignore" file.
    For example, special area A10 does not go on the GitHub repo.
-   Check the GitHub repo before you push if you are in doubt.
-1. Do not add PDFs to the GitHub repo until you are sure they are final
+   Check the GitHub repository before you push if you are in doubt.
+1. Do not add PDFs to the GitHub repository until you are sure they are final
    because keeping PDFs in version control uses a lot of data.
    For example, add the line "[Year]/" to ".gitignore" until the PDFs are final,
    where "[Year]" is say, "2023" for the 2023 data summary reports
