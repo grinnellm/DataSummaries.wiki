@@ -3,7 +3,7 @@
 This wiki describes the steps to make the Pacific Herring data summaries.
 **Read this wiki before you start.**
 After you install the necessary programs and get the data,
-there are two main parts to creating the data summaries:
+there are two main parts to creating the data summaries.
 
 1. Grab the data from the databases and
 create the tables, figures, and data
