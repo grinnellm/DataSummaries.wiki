@@ -41,8 +41,8 @@ stock assessment Science Response (SR) document,
 you should also have the
 [herringsr](https://github.com/pbs-assess/herringsr)
 repository in this same root folder (i.e., "C:/[path/to/repos]/herringsr").
-From now on, I will refer to "C:/[path/to/repos]/" as "./", so
-"C:/[path/to/repos]/herringsr" is the same as "./herringsr".
+From now on, "./" is equivalent to "C:/[path/to/repos]/", so
+"./herringsr" is equivalent to "C:/[path/to/repos]/herringsr".
 
 Once you have these folders, get set-up to make the data summaries.
 Note that the "set up" process can take a while,
