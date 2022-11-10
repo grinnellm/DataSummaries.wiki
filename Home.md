@@ -8,9 +8,9 @@ there are two main parts to creating the data summaries:
 1. Grab the data from the databases and
 create the tables, figures, and data
 for each stock assessment region (SAR).
-These outputs are used in the next step to make the data summary report.
-In addition, create the input data file for the
-Pacific Herring statistical catch-age (SCA) model.
+These outputs are used in the next step to make the data summary reports.
+In addition, this step creates input data files for the
+Pacific Herring statistical catch-age (SCA) models.
 This is done in the [DataSummaries](https://github.com/grinnellm/DataSummaries) repo.
 
 1. Compile the data summary report as a PDF for each SAR.
@@ -46,8 +46,9 @@ From now on, I will refer to "C:/[path/to/repos]/" as "./", so
 
 Once you have these folders, get set-up to make the data summaries.
 Note that the "set up" process can take a while,
-usually because of issues around MS Access drivers and 32- vs 64-bit programs.
-This causes issues because the databases are 32-bit
+usually because of issues around MS Access drivers and
+32- vs 64-bit programs.
+The main issue is that the databases are 32-bit
 but most programs are now 64-bit by default.
 
 # Set-up: programs and data
@@ -65,11 +66,13 @@ you may need to request this from IT.
 
 Install R-4.3.1 on your machine. 
 This is the last version to include a 32-bit version of R.
-A 32-bit version of R is required to link with the 32-bit MS Access databases.
+A 32-bit version of R is required to link with
+the 32-bit MS Access databases.
 Use `devtools::install_github()` to load the
-[pbs-assess](https://github.com/pbs-assess) packages
-and the [SpawnIndex](https://github.com/grinnellm/SpawnIndex) package.
-Alternatively, clone the repositories and then `build` them on your machine.
+[pbs-assess](https://github.com/pbs-assess) packages and the
+[SpawnIndex](https://github.com/grinnellm/SpawnIndex) package.
+Alternatively, clone the repositories and then
+`build` them on your machine.
 
 ### RStudio
 
@@ -129,7 +132,8 @@ when you run the data summaries.**
     1. Note that usually `makeAnimation <- FALSE` because
        it takes a while to make the animation.
        You only have to make the animation once when you update spawn data
-       (if `makeAnimation <- FALSE`, the script uses the animation from the previous run,
+       (if `makeAnimation <- FALSE`, the script uses
+       the animation from the previous run,
        which is saved in "./DataSummaries/Animations".
        
 1. Production.
@@ -144,7 +148,8 @@ when you run the data summaries.**
 
 Compile the data summary reports in the
 [Reports](https://github.com/grinnellm/Reports) repo.
-This step creates the PDFs that contain information from the previous step.
+This step creates the PDFs that
+contain information from the previous step.
 Note that the default "year" used in the data summary report
 is the maximum value of `yrRange` from "Summary.R".
 Reports are not the same for each SAR:
@@ -172,9 +177,9 @@ For help with debugging tinytex, check this [help page](https://yihui.org/tinyte
 
 ### Privacy
 
-Do not add the new PDFs to the repository until they have been vetted.
+Do not add the new PDFs to the repository until they have been checked.
 
-1. Data must be checked for privacy concerns.
+1. Data (e.g., catch data) must be checked for privacy concerns.
 1. Content and text should be checked by Fish Management.
 1. The [Reports](https://github.com/grinnellm/Reports) repository is public, but
    you can control what goes on GitHub using the ".gitignore" file.
