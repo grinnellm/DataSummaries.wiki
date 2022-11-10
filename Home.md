@@ -40,7 +40,7 @@ Note: if you make the Pacific Herring
 stock assessment Science Response (SR) document,
 you should also have the
 [herringsr](https://github.com/pbs-assess/herringsr)
-repository in this same root folder: "C:/[path/to/repos]/herringsr".
+repository in this same root folder (i.e., "C:/[path/to/repos]/herringsr").
 From now on, I will refer to "C:/[path/to/repos]/" as "./", so
 "C:/[path/to/repos]/herringsr" is the same as "./herringsr".
 
