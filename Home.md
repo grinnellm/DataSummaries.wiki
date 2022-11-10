@@ -20,6 +20,7 @@ Another repository is required,
 [HerringFunctions](https://github.com/grinnellm/HerringFunctions).
 Fork or clone these repositories on your machine to get started.
 Put them all in the same root folder, for example "C:/[path/to/repos]/".
+Note that in the following text, "./" is equivalent to "C:/[path/to/repos]/".
 You will need one more folder in this root called
 "Data" which is **not** under version control.
 Get the files and folders that go in the "Data" folder from someone (e.g., me).
@@ -28,21 +29,19 @@ it contains data that has privacy restrictions and it has some large files.
 
 Thus you should have the following folders: 
 
-1. "C:/[path/to/repos]/DataSummaries",
+1. "./DataSummaries",
 
-1. "C:/[path/to/repos]/Reports",
+1. "./Reports",
 
-1. "C:/[path/to/repos]/HerringFunctions", and
+1. "./HerringFunctions", and
 
-1. "C:/[path/to/repos]/Data".
+1. "./Data".
 
 Note: if you make the Pacific Herring
 stock assessment Science Response (SR) document,
 you should also have the
 [herringsr](https://github.com/pbs-assess/herringsr)
-repository in this same root folder (i.e., "C:/[path/to/repos]/herringsr").
-From now on, "./" is equivalent to "C:/[path/to/repos]/", so
-"./herringsr" is equivalent to "C:/[path/to/repos]/herringsr".
+repository in this same root folder (i.e., "./herringsr").
 
 Once you have these folders, get set-up to make the data summaries.
 Note that the "set up" process can take a while,
