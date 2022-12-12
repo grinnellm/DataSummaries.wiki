@@ -85,6 +85,7 @@ if you are having issues, run the data summaries in the R Gui.
 
 Get the Pacific Herring databases from "H:/" and
 copy them to "./Data/Local".
+Note that you will need to request permission to use this drive.
 Then open the frontend database (i.e., "HSA_Program_v6.2.mdb"),
 and link the backend databases:
 biosamples, catch, locations, and spawn.
@@ -101,6 +102,7 @@ click through the options (it can take a while).
 
 Run the data summaries in the
 [DataSummaries](https://github.com/grinnellm/DataSummaries) repo.
+Note: make a `DataSummaries` project in the root folder.
 This step links to the databases and grabs the data:
 biological data such as weight- and length-at-age,
 catch data,
@@ -147,6 +149,7 @@ when you run the data summaries.**
 
 Compile the data summary reports in the
 [Reports](https://github.com/grinnellm/Reports) repo.
+Note: make a `Reports` project in the root folder.
 This step creates the PDFs that
 contain information from the previous step.
 Note that the default "year" used in the data summary report
