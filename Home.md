@@ -1,7 +1,6 @@
 # Overview
 
-This wiki describes the steps to make the Pacific Herring data summaries.
-**Read this wiki before you start.**
+This document describes the steps to make the Pacific Herring data summaries.
 After you install the necessary programs and get the data,
 there are two main parts to creating the data summaries.
 
