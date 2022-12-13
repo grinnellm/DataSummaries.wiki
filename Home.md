@@ -42,6 +42,9 @@ stock assessment Science Response (SR) document,
 you should also have the
 [herringsr](https://github.com/pbs-assess/herringsr)
 repository in this same root folder (i.e., "./herringsr").
+If this repository is missing, you may get an error because
+running the data summaries updates some data files in "./herringsr/data"
+(e.g., see the variable `srLoc` in the file "Summary.R").
 
 Once you have these folders, get set-up to make the data summaries.
 Note that the "set up" process can take a while,
