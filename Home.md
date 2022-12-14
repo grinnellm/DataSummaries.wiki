@@ -88,7 +88,7 @@ if you are having issues, run the data summaries in the R Gui.
 Get the Pacific Herring databases from "H:/" and
 copy them to "./Data/Local".
 Note that you will need to request permission to use this drive.
-Then open the frontend database (i.e., "HSA_Program_v6.2.mdb"),
+Then open the frontend database (i.e., "HSA_Program_v*.mdb"),
 and link the backend databases:
 biosamples, catch, locations, and spawn.
 MS Access will give a message that the backends are not linked, and
